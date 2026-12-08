@@ -1,0 +1,19 @@
+.valoracion {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.valoracion__estrella {
+  color: #d1d5db;
+}
+
+.valoracion__estrella--llena {
+  color: #f5b301;
+}
+
+.valoracion__numero {
+  margin-left: 0.35rem;
+  color: var(--color-gris);
+  font-size: 0.8rem;
+}

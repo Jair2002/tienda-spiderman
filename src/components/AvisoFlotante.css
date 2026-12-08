@@ -1,0 +1,56 @@
+.aviso-flotante {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 60;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  max-width: 380px;
+  padding: 1rem 1.1rem;
+  background-color: var(--color-blanco);
+  border-left: 6px solid var(--color-alerta);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-fuerte);
+  animation: aviso-flotante-entrada 0.35s ease-out;
+}
+
+.aviso-flotante__icono {
+  font-size: 1.8rem;
+}
+
+.aviso-flotante__contenido {
+  flex: 1;
+}
+
+.aviso-flotante__titulo {
+  color: var(--color-alerta);
+}
+
+.aviso-flotante__mensaje {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: var(--color-negro);
+}
+
+.aviso-flotante__cerrar {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--color-gris);
+  cursor: pointer;
+}
+
+@keyframes aviso-flotante-entrada {
+  from { transform: translateX(110%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  .aviso-flotante {
+    left: 1rem;
+    right: 1rem;
+    max-width: none;
+  }
+}

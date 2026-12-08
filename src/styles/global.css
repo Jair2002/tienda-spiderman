@@ -1,0 +1,231 @@
+/* Variables y estilos base. El resto de estilos están en cada componente siguiendo BEM:
+   .bloque, .bloque__elemento, .bloque--modificador */
+:root {
+  --color-rojo: #c8102e;
+  --color-rojo-oscuro: #8e0b20;
+  --color-azul: #1d3fbb;
+  --color-azul-oscuro: #0b1e66;
+  --color-negro: #121212;
+  --color-gris: #6b7280;
+  --color-gris-claro: #f3f4f6;
+  --color-borde: #e5e7eb;
+  --color-blanco: #ffffff;
+  --color-exito: #15803d;
+  --color-alerta: #b45309;
+  --radio: 12px;
+  --sombra: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --sombra-fuerte: 0 10px 30px rgba(0, 0, 0, 0.18);
+  --fuente: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --ancho-max: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Fondo general: imagen de telaraña fija detrás de todo el contenido.
+   Se pone en un pseudo-elemento fijo para que también funcione en móviles. */
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  color: var(--color-negro);
+  line-height: 1.5;
+  background-color: var(--color-azul-oscuro);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url('/img/fondo.jpg') center / cover no-repeat;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+/* Bloque reutilizable: boton */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--sombra);
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.boton--primario {
+  background-color: var(--color-rojo);
+  color: var(--color-blanco);
+}
+
+.boton--primario:hover:not(:disabled) {
+  background-color: var(--color-rojo-oscuro);
+}
+
+.boton--secundario {
+  background-color: var(--color-azul);
+  color: var(--color-blanco);
+}
+
+.boton--contorno {
+  background-color: transparent;
+  border-color: var(--color-azul);
+  color: var(--color-azul);
+}
+
+.boton--peligro {
+  background-color: transparent;
+  border-color: var(--color-rojo);
+  color: var(--color-rojo);
+}
+
+.boton--pequeno {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.875rem;
+}
+
+.boton--bloque {
+  width: 100%;
+}
+
+/* Bloque reutilizable: pagina (contenedor de cada vista) */
+.pagina {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.pagina__titulo {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  color: var(--color-blanco);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.pagina__subtitulo {
+  margin: 0 0 1.5rem;
+  color: #e5e7eb;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.pagina__subtitulo a {
+  color: var(--color-blanco);
+  font-weight: 600;
+}
+
+.pagina__seccion {
+  margin-top: 2.5rem;
+}
+
+.pagina__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .pagina__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Bloque reutilizable: campo de formulario */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.campo__etiqueta {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.campo__entrada {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  font: inherit;
+  background-color: var(--color-blanco);
+}
+
+.campo__entrada:focus {
+  outline: 2px solid var(--color-azul);
+  outline-offset: 1px;
+}
+
+.campo__entrada--error {
+  border-color: var(--color-rojo);
+}
+
+.campo__error {
+  color: var(--color-rojo);
+  font-size: 0.8rem;
+}
+
+/* Bloque reutilizable: etiqueta de estado */
+.estado {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.estado--procesando { background-color: #dbeafe; color: var(--color-azul-oscuro); }
+.estado--entregado { background-color: #dcfce7; color: var(--color-exito); }
+.estado--devolucion { background-color: #fef3c7; color: var(--color-alerta); }
+
+.pagina__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pagina__rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+.pagina__aviso {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  background-color: #fff1f2;
+  color: var(--color-rojo-oscuro);
+  font-size: 0.85rem;
+  font-weight: 600;
+}

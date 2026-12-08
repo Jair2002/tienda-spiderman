@@ -1,0 +1,80 @@
+.banner {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3.5rem 2.5rem;
+  border-radius: calc(var(--radio) * 2);
+  color: var(--color-blanco);
+  background:
+    url('/img/banner.svg') right center / 420px no-repeat,
+    linear-gradient(120deg, var(--color-azul-oscuro) 0%, var(--color-azul) 45%, var(--color-rojo) 100%);
+  box-shadow: var(--sombra-fuerte);
+}
+
+.banner__contenido {
+  max-width: 560px;
+  position: relative;
+  z-index: 1;
+}
+
+.banner__etiqueta {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.2);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.banner__titulo {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.banner__resaltado {
+  color: #E01E37;
+}
+
+.banner__texto {
+  margin: 1rem 0 1.5rem;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.banner__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.banner__boton-claro {
+  background-color: var(--color-blanco);
+  color: var(--color-azul-oscuro);
+}
+
+.banner__decoracion {
+  font-size: 9rem;
+  animation: banner-colgar 3s ease-in-out infinite alternate;
+}
+
+@keyframes banner-colgar {
+  from { transform: translateY(-12px) rotate(-6deg); }
+  to { transform: translateY(12px) rotate(6deg); }
+}
+
+@media (max-width: 760px) {
+  .banner {
+    padding: 2rem 1.5rem;
+  }
+
+  .banner__decoracion {
+    display: none;
+  }
+}

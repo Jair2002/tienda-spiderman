@@ -1,0 +1,23 @@
+.icono-perfil {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+
+.icono-perfil:hover {
+  transform: scale(1.08);
+}
+
+.icono-perfil__texto {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .icono-perfil__texto {
+    display: none;
+  }
+}

@@ -1,0 +1,138 @@
+/* Bloque compartido por las vistas de Iniciar sesión y Crear cuenta */
+.acceso {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--color-blanco);
+  border-top: 6px solid var(--color-rojo);
+  border-radius: calc(var(--radio) * 1.5);
+  box-shadow: var(--sombra);
+}
+
+.acceso__encabezado {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.acceso__icono {
+  font-size: 2.8rem;
+}
+
+.acceso__titulo {
+  margin: 0.25rem 0;
+  color: var(--color-azul-oscuro);
+}
+
+.acceso__texto {
+  margin: 0;
+  color: var(--color-gris);
+}
+
+.acceso__alerta {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background-color: #fff1f2;
+  color: var(--color-rojo-oscuro);
+  font-weight: 600;
+}
+
+.acceso__separador {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  color: var(--color-gris);
+  font-size: 0.85rem;
+}
+
+.acceso__separador::before,
+.acceso__separador::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-borde);
+}
+
+.acceso__google {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.acceso__google-g {
+  font-weight: 900;
+  color: #4285f4;
+}
+
+.acceso__cambiar {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--color-azul);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.acceso__fila {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.acceso__advertencia {
+  margin: 0.5rem 0 1.25rem;
+  padding: 1rem;
+  border-left: 5px solid var(--color-alerta);
+  border-radius: 8px;
+  background-color: #fffbeb;
+}
+
+.acceso__advertencia-titulo {
+  color: var(--color-alerta);
+}
+
+.acceso__advertencia-texto {
+  margin: 0.3rem 0 0.75rem;
+  font-size: 0.9rem;
+}
+
+.acceso__casilla {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.acceso__casilla input {
+  accent-color: var(--color-rojo);
+}
+
+.acceso__error {
+  margin: 0 0 1rem;
+}
+
+.acceso__pie {
+  margin: 1.25rem 0 0;
+  text-align: center;
+  color: var(--color-gris);
+}
+
+@media (max-width: 520px) {
+  .acceso {
+    padding: 1.25rem;
+  }
+
+  .acceso__fila {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,42 @@
+.notificacion {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 360px;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radio);
+  color: var(--color-blanco);
+  box-shadow: var(--sombra-fuerte);
+  animation: notificacion-entrada 0.3s ease-out;
+}
+
+.notificacion--exito {
+  background-color: var(--color-exito);
+}
+
+.notificacion--error {
+  background-color: var(--color-rojo);
+}
+
+.notificacion__mensaje {
+  flex: 1;
+  font-weight: 600;
+}
+
+.notificacion__cerrar {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@keyframes notificacion-entrada {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

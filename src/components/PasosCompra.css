@@ -1,0 +1,60 @@
+.pasos-compra {
+  display: flex;
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  counter-reset: paso;
+}
+
+.pasos-compra__paso {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  color: #d1d5db;
+  font-weight: 600;
+}
+
+.pasos-compra__paso:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 1.1rem;
+  left: calc(50% + 1.4rem);
+  right: calc(-50% + 1.4rem);
+  height: 3px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.pasos-compra__numero {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.pasos-compra__paso--actual {
+  color: var(--color-blanco);
+}
+
+.pasos-compra__paso--actual .pasos-compra__numero {
+  background-color: var(--color-rojo);
+  color: var(--color-blanco);
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.25);
+}
+
+.pasos-compra__paso--completado {
+  color: #86efac;
+}
+
+.pasos-compra__paso--completado .pasos-compra__numero {
+  background-color: var(--color-exito);
+  color: var(--color-blanco);
+}
+
+.pasos-compra__paso--completado::after {
+  background-color: var(--color-exito) !important;
+}

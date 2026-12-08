@@ -1,0 +1,32 @@
+.categorias-destacadas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.categorias-destacadas__tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem 0.5rem;
+  background-color: var(--color-blanco);
+  border: 2px solid transparent;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  text-decoration: none;
+  font-weight: 700;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.categorias-destacadas__tarjeta:hover {
+  border-color: var(--color-rojo);
+  transform: translateY(-4px);
+}
+
+.categorias-destacadas__icono {
+  font-size: 2.4rem;
+}

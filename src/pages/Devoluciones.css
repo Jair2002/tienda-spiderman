@@ -1,0 +1,42 @@
+.devoluciones__titulo {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  color: var(--color-blanco);
+}
+
+.devoluciones__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.devoluciones__elemento {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1rem;
+  background-color: var(--color-blanco);
+  border-left: 5px solid var(--color-alerta);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.devoluciones__cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.devoluciones__dato {
+  color: var(--color-gris);
+  font-size: 0.875rem;
+}
+
+.devoluciones__reembolso {
+  font-weight: 700;
+  color: var(--color-exito);
+}

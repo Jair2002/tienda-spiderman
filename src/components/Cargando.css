@@ -1,0 +1,22 @@
+.cargando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 4rem 1rem;
+  color: var(--color-gris);
+}
+
+.cargando__spinner {
+  width: 48px;
+  height: 48px;
+  border: 5px solid var(--color-borde);
+  border-top-color: var(--color-rojo);
+  border-right-color: var(--color-azul);
+  border-radius: 50%;
+  animation: cargando-girar 0.8s linear infinite;
+}
+
+@keyframes cargando-girar {
+  to { transform: rotate(360deg); }
+}

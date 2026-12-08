@@ -1,0 +1,22 @@
+.tabla-atributos {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+.tabla-atributos__fila:nth-child(odd) {
+  background-color: var(--color-gris-claro);
+}
+
+.tabla-atributos__clave,
+.tabla-atributos__valor {
+  padding: 0.6rem 0.9rem;
+  text-align: left;
+}
+
+.tabla-atributos__clave {
+  width: 40%;
+  color: var(--color-gris);
+  font-weight: 600;
+}

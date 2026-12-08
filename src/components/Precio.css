@@ -1,0 +1,9 @@
+.precio {
+  font-weight: 800;
+  color: var(--color-rojo);
+  font-size: 1.1rem;
+}
+
+.precio--grande {
+  font-size: 2rem;
+}

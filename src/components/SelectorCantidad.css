@@ -1,0 +1,31 @@
+.selector-cantidad {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--color-borde);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.selector-cantidad__boton {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: none;
+  background-color: var(--color-gris-claro);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.selector-cantidad__boton:hover:not(:disabled) {
+  background-color: var(--color-borde);
+}
+
+.selector-cantidad__boton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.selector-cantidad__valor {
+  min-width: 2.5rem;
+  text-align: center;
+  font-weight: 700;
+}

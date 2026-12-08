@@ -1,0 +1,39 @@
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-azul), var(--color-rojo));
+  color: var(--color-blanco);
+  font-weight: 800;
+  font-size: 1rem;
+  object-fit: cover;
+  border: 2px solid var(--color-blanco);
+  flex-shrink: 0;
+}
+
+.avatar--imagen {
+  background: var(--color-blanco);
+}
+
+.avatar--grande {
+  width: 7.5rem;
+  height: 7.5rem;
+  font-size: 2.5rem;
+  border-width: 4px;
+  box-shadow: var(--sombra-fuerte);
+}
+
+/* En móvil el avatar de la cabecera vuelve a un tamaño compacto */
+@media (max-width: 760px) {
+  .avatar {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .avatar--grande {
+    width: 7.5rem;
+    height: 7.5rem;
+  }
+}

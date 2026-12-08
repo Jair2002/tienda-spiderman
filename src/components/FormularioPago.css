@@ -1,0 +1,78 @@
+.formulario-pago {
+  padding: 1.5rem;
+  background-color: var(--color-blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.formulario-pago__grupo {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  border: none;
+}
+
+.formulario-pago__leyenda {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-azul-oscuro);
+}
+
+.formulario-pago__fila {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.formulario-pago__fila--mitades {
+  grid-template-columns: 1fr 1fr;
+}
+
+.formulario-pago__cliente {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  background-color: #eff6ff;
+  color: var(--color-azul-oscuro);
+  font-size: 0.9rem;
+}
+
+/* Vista previa de la tarjeta que se actualiza mientras se escribe */
+.formulario-pago__vista-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 340px;
+  margin-bottom: 1.25rem;
+  padding: 1.25rem;
+  border-radius: 14px;
+  color: var(--color-blanco);
+  background:
+    url('/img/banner.svg') right -60px center / 220px no-repeat,
+    linear-gradient(135deg, var(--color-azul-oscuro), var(--color-rojo));
+  box-shadow: var(--sombra-fuerte);
+  font-family: 'Courier New', monospace;
+}
+
+.formulario-pago__marca {
+  align-self: flex-end;
+  font-family: var(--fuente);
+  font-weight: 800;
+}
+
+.formulario-pago__numero {
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+}
+
+.formulario-pago__pie-tarjeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .formulario-pago__fila {
+    grid-template-columns: 1fr;
+  }
+}

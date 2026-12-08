@@ -1,0 +1,49 @@
+.pie-pagina {
+  background-color: var(--color-negro);
+  color: #d1d5db;
+  margin-top: 2rem;
+}
+
+.pie-pagina__contenedor {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.pie-pagina__columna {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.pie-pagina__titulo {
+  margin: 0 0 0.4rem;
+  color: var(--color-blanco);
+  font-size: 1rem;
+}
+
+.pie-pagina__texto {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.pie-pagina__enlace {
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.pie-pagina__enlace:hover {
+  color: var(--color-blanco);
+  text-decoration: underline;
+}
+
+.pie-pagina__legal {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  border-top: 1px solid #2d2d2d;
+}
